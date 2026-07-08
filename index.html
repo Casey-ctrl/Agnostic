@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agnostic Atheist — Two Honest Questions</title>
+<meta name="description" content="A position built on two separate questions: what do you believe, and what can you know. Explore the belief–knowledge grid.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a href="#top" class="wordmark">
+    <span class="wordmark-glyph">?</span>
+    <span class="wordmark-text">agnostic&nbsp;atheist</span>
+  </a>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="#grid">The Grid</a>
+    <a href="#terms">Terms</a>
+    <a href="#spectrum">Spectrum</a>
+    <a href="#questions">Questions</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <p class="eyebrow">belief × knowledge — two separate questions</p>
+    <h1 class="hero-title">
+      I don't know.<br>
+      <em>Therefore</em> I don't believe.
+    </h1>
+    <p class="hero-sub">
+      Most arguments about god collapse two different questions into one.
+      <strong>Do you believe a god exists?</strong> is a question about conviction.
+      <strong>Can anyone know for certain?</strong> is a question about evidence.
+      You can answer both honestly, and separately, without contradiction.
+    </p>
+    <a href="#grid" class="hero-cta">
+      <span>See where that lands you</span>
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2v11M3 9l5 5 5-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </section>
+
+  <!-- ===================== THE GRID (signature element) ===================== -->
+  <section class="grid-section" id="grid">
+    <div class="section-head">
+      <p class="eyebrow">the signature element</p>
+      <h2>Belief is not the same axis as knowledge</h2>
+      <p class="section-lede">
+        Theism and atheism answer "what do you believe." Gnosticism and agnosticism answer
+        "what do you claim to know." Cross them, and you get four honest positions —
+        not two warring camps. Click a corner.
+      </p>
+    </div>
+
+    <div class="quadrant-wrap">
+      <span class="axis-label axis-top">knowledge: claims certainty</span>
+      <span class="axis-label axis-bottom">knowledge: claims no certainty</span>
+      <span class="axis-label axis-left">belief: holds one</span>
+      <span class="axis-label axis-right">belief: holds none</span>
+
+      <div class="quadrant-grid" role="group" aria-label="Belief and knowledge quadrant">
+        <button class="quad" data-quad="gnostic-theist" aria-pressed="false">
+          <span class="quad-name">Gnostic Theist</span>
+          <span class="quad-tag">believes, and is certain</span>
+        </button>
+        <button class="quad" data-quad="gnostic-atheist" aria-pressed="false">
+          <span class="quad-name">Gnostic Atheist</span>
+          <span class="quad-tag">doesn't believe, and is certain</span>
+        </button>
+        <button class="quad" data-quad="agnostic-theist" aria-pressed="false">
+          <span class="quad-name">Agnostic Theist</span>
+          <span class="quad-tag">believes, without certainty</span>
+        </button>
+        <button class="quad active" data-quad="agnostic-atheist" aria-pressed="true">
+          <span class="you-are-here">you are here</span>
+          <span class="quad-name">Agnostic Atheist</span>
+          <span class="quad-tag">doesn't believe, without certainty</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="quad-detail" id="quad-detail" aria-live="polite">
+      <!-- populated by script.js -->
+    </div>
+  </section>
+
+  <!-- ===================== TERMS ===================== -->
+  <section class="terms" id="terms">
+    <div class="section-head">
+      <p class="eyebrow">definitions, held separately</p>
+      <h2>Three words people flatten into one</h2>
+    </div>
+
+    <div class="term-cards">
+      <article class="term-card">
+        <p class="term-label">atheism</p>
+        <h3>An absence, not a claim</h3>
+        <p>The lack of belief in a god or gods. It answers nothing about knowledge —
+          only that the specific conviction "a god exists" isn't held. It's the same
+          state you're already in regarding thousands of other gods you were never
+          taught to consider.</p>
+      </article>
+      <article class="term-card">
+        <p class="term-label">agnosticism</p>
+        <h3>A limit, not a shrug</h3>
+        <p>The position that a god's existence is unknown, and likely unknowable,
+          given the evidence available. It's not indecision — it's a specific claim
+          about the boundaries of what can be verified.</p>
+      </article>
+      <article class="term-card term-card-highlight">
+        <p class="term-label">agnostic atheism</p>
+        <h3>Both, stacked honestly</h3>
+        <p>No belief in a god, and no claim to know for certain that none exists.
+          It treats "I believe" and "I know" as different verbs that don't have to
+          agree, because in most people's actual reasoning, they don't.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== SPECTRUM (secondary interactive) ===================== -->
+  <section class="spectrum" id="spectrum">
+    <div class="section-head">
+      <p class="eyebrow">conviction isn't binary</p>
+      <h2>Where on the dial are you?</h2>
+      <p class="section-lede">
+        Certainty runs on a scale, not a switch. Drag the dial between a god
+        provably existing and provably not — most people, pressed honestly, land
+        somewhere short of either end.
+      </p>
+    </div>
+
+    <div class="dial-wrap">
+      <input type="range" min="1" max="7" step="1" value="6" id="dial" class="dial" aria-describedby="dial-readout">
+      <div class="dial-ticks" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="dial-readout" id="dial-readout">
+        <span class="dial-number">6</span>
+        <span class="dial-label">Very low confidence a god exists — but stops short of certainty it doesn't</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== QUESTIONS / FAQ ===================== -->
+  <section class="questions" id="questions">
+    <div class="section-head">
+      <p class="eyebrow">the questions this position invites</p>
+      <h2>Answered plainly, not defensively</h2>
+    </div>
+
+    <div class="accordion">
+
+      <div class="acc-item">
+        <button class="acc-trigger" aria-expanded="false">
+          <span>Isn't "I don't know" just fence-sitting?</span>
+          <span class="acc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="acc-panel">
+          <p>No — fence-sitting implies two equally weighted options are being avoided.
+          This position weighs the evidence, finds it insufficient to justify belief,
+          and says so directly. Withholding belief for lack of evidence is not the
+          same as refusing to look at the evidence.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-trigger" aria-expanded="false">
+          <span>If you can't know for sure, why not believe just in case?</span>
+          <span class="acc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="acc-panel">
+          <p>Betting on belief only works if there's exactly one specific god and one
+          specific set of terms to hedge against. In practice there are thousands of
+          mutually exclusive claims about what belief is even supposed to look like,
+          which makes "believe just in case" impossible to act on consistently.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-trigger" aria-expanded="false">
+          <span>What would actually change your mind?</span>
+          <span class="acc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="acc-panel">
+          <p>Evidence that meets the same bar used for every other extraordinary
+          claim — something observable, repeatable, and not equally explained by
+          more mundane causes. The bar isn't special. It's the same one applied
+          everywhere else, just not suspended here.</p>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-trigger" aria-expanded="false">
+          <span>Doesn't rejecting certainty about atheism weaken the position?</span>
+          <span class="acc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="acc-panel">
+          <p>The opposite — claiming certainty you don't have is the weaker position,
+          because it can be dismantled with a single counterexample. Saying "I don't
+          believe, and I don't claim to know" is a smaller, sturdier claim that
+          doesn't overreach past what the evidence supports.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p class="footer-line">Certainty is a claim. Doubt is a method.</p>
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="#grid">The Grid</a>
+    <a href="#terms">Terms</a>
+    <a href="#spectrum">Spectrum</a>
+    <a href="#questions">Questions</a>
+  </nav>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
